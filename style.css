@@ -1,0 +1,395 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5faf8;
+    color: #173b3b;
+}
+
+/* Navigation */
+header {
+    background: white;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    color: #173b3b;
+}
+
+.logo span {
+    color: #159b83;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #173b3b;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #159b83;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* Home */
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 60px 8%;
+    background: #e7f5ef;
+    gap: 35px;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #159b83;
+}
+
+.hero-content p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #526b68;
+}
+
+.btn {
+    display: inline-block;
+    background: #159b83;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #116d60;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    width: 330px;
+    height: 330px;
+    background: #159b83;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 15px 35px #159b8340;
+}
+
+.medical-icon {
+    font-size: 100px;
+}
+
+/* Common Sections */
+.section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    color: #173b3b;
+    margin-bottom: 12px;
+}
+
+.section-desc {
+    text-align: center;
+    color: #71817e;
+    margin-bottom: 40px;
+}
+
+/* Services */
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000008;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #159b8320;
+}
+
+.icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #71817e;
+    line-height: 1.6;
+}
+
+/* Doctors */
+.doctors {
+    background: #eaf5f0;
+}
+
+.doctor-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.doctor-card {
+    background: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-7px);
+}
+
+.doctor-icon {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.doctor-card h3 {
+    margin-bottom: 10px;
+}
+
+.doctor-card p {
+    color: #159b83;
+    margin-bottom: 8px;
+}
+
+.doctor-card span {
+    font-size: 12px;
+    color: #71817e;
+}
+
+/* About */
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    max-width: 850px;
+    margin: 35px auto 0;
+}
+
+.about-content p,
+.about-content li {
+    line-height: 1.8;
+    color: #61736f;
+}
+
+.about-content ul {
+    padding-left: 22px;
+}
+
+.about-icon {
+    min-width: 180px;
+    height: 180px;
+    background: #159b83;
+    color: white;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-size: 85px;
+}
+
+/* Appointment */
+.appointment {
+    background: #eaf5f0;
+}
+
+#appointmentForm {
+    max-width: 600px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    margin: auto;
+    box-shadow: 0 5px 25px #00000010;
+}
+
+#appointmentForm input:not([type="checkbox"]),
+#appointmentForm select,
+#appointmentForm textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 17px;
+    border: 1px solid #d6e5df;
+    border-radius: 6px;
+    outline: none;
+}
+
+#appointmentForm input:focus,
+#appointmentForm select:focus,
+#appointmentForm textarea:focus {
+    border-color: #159b83;
+}
+
+#appointmentForm textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.consent {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 17px;
+    font-size: 13px;
+    color: #61736f;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #159b83;
+}
+
+/* Contact */
+.contact-box {
+    text-align: center;
+    line-height: 2.5;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 550px;
+    margin: auto;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+/* Footer */
+footer {
+    background: #173b3b;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+    line-height: 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 650px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 20px 7%;
+        box-shadow: 0 5px 10px #00000010;
+    }
+
+    .menu.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 250px;
+        height: 250px;
+    }
+
+    .medical-icon {
+        font-size: 70px;
+    }
+
+    .service-container,
+    .doctor-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-content ul {
+        text-align: left;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    #appointmentForm {
+        padding: 22px;
+    }
+}

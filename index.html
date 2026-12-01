@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus | Healthcare Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Care<span>Plus</span></h2>
+
+            <div class="menu" id="menu">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#doctors">Doctors</a>
+                <a href="#about">About</a>
+                <a href="#appointment">Appointment</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Health Is Our <span>Priority</span></h1>
+            <p>
+                Welcome to CarePlus Healthcare.
+                We provide simple healthcare information
+                and help you request appointments.
+            </p>
+            <a href="#appointment" class="btn">Book Appointment</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="medical-icon">✚</div>
+            <h2>CAREPLUS</h2>
+            <p>Healthcare With Care</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-desc">Explore our healthcare services</p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="icon">🩺</div>
+                <h3>General Checkup</h3>
+                <p>Routine health checkup information and care.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">👨‍👩‍👧</div>
+                <h3>Family Healthcare</h3>
+                <p>Healthcare information for every family member.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">❤️</div>
+                <h3>Heart Health</h3>
+                <p>General information about heart health.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🧠</div>
+                <h3>Wellness Guidance</h3>
+                <p>General wellbeing and healthy lifestyle information.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="section doctors" id="doctors">
+        <h2 class="section-title">Our Doctors</h2>
+        <p class="section-desc">Meet our sample healthcare team</p>
+
+        <div class="doctor-container">
+
+            <div class="doctor-card">
+                <div class="doctor-icon">👨‍⚕️</div>
+                <h3>Dr. Rahul Sharma</h3>
+                <p>General Physician</p>
+                <span>Sample Profile</span>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-icon">👩‍⚕️</div>
+                <h3>Dr. Priya Reddy</h3>
+                <p>Family Healthcare</p>
+                <span>Sample Profile</span>
+            </div>
+
+            <div class="doctor-card">
+                <div class="doctor-icon">👨‍⚕️</div>
+                <h3>Dr. Arjun Kumar</h3>
+                <p>Wellness Consultant</p>
+                <span>Sample Profile</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <h2 class="section-title">About CarePlus</h2>
+
+        <div class="about-content">
+            <div class="about-icon">✚</div>
+
+            <div>
+                <h3>Healthcare Made Simple</h3>
+                <p>
+                    CarePlus is a healthcare website project
+                    designed to make healthcare information
+                    and appointment requests easy to access.
+                    Our goal is to create a simple and
+                    user-friendly healthcare experience.
+                </p>
+                <br>
+                <p>Our main features include:</p>
+                <ul>
+                    <li>Healthcare service information</li>
+                    <li>Sample doctor profiles</li>
+                    <li>Appointment request form</li>
+                    <li>Responsive website design</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section class="section appointment" id="appointment">
+        <h2 class="section-title">Book An Appointment</h2>
+        <p class="section-desc">Fill in your details to make a demo request</p>
+
+        <form id="appointmentForm">
+
+            <input type="text" id="name"
+                placeholder="Enter Your Name" required>
+
+            <input type="email" id="email"
+                placeholder="Enter Your Email" required>
+
+            <select id="service" required>
+                <option value="">Select Service</option>
+                <option>General Checkup</option>
+                <option>Family Healthcare</option>
+                <option>Heart Health</option>
+                <option>Wellness Guidance</option>
+            </select>
+
+            <input type="date" id="date" required>
+
+            <textarea id="message"
+                placeholder="Enter Your Message (Optional)"></textarea>
+
+            <label class="consent">
+                <input type="checkbox" id="consent" required>
+                I understand this is a demo request.
+            </label>
+
+            <button type="submit" class="btn">
+                Submit Request
+            </button>
+
+            <p id="result"></p>
+
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <h2 class="section-title">Contact Us</h2>
+
+        <div class="contact-box">
+            <p>📧 Email: hello@careplus.example</p>
+            <p>📞 Phone: +91 98765 43210 (Sample)</p>
+            <p>📍 Location: Hyderabad, India (Sample)</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>CarePlus Healthcare</h2>
+        <p>Healthcare Information Made Simple</p>
+        <p>© <span id="year"></span> CarePlus. Student Demo Project.</p>
+        <p>Not a real healthcare provider. Not for emergencies.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
